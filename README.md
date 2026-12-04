@@ -30,7 +30,7 @@ A future featured analytics project.
 `SQL` `Power BI`
 
 <p align="center">
-  <img src="assets/retro-computer.gif" width="360" alt="Retro computer building a project">
+  <img src="assets/retro-computer-v2.gif" width="420" alt="Retro computer building a project">
 </p>
 
 ---
