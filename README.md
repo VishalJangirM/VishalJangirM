@@ -24,4 +24,4 @@
 <a href="mailto:vishaljangir.mca@gmail.com"><img src="./assets/gmail.svg" width="32%" alt="Email vishaljangir.mca@gmail.com"></a>
 </p>
 
-<p align="center">© 2026 · BUILT WITH CURIOSITY AND CODE</p>
+<p align="center">Vishal Jangir M © 2026 · BUILT WITH CURIOSITY AND CODE</p>
