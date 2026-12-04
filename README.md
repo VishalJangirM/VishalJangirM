@@ -6,13 +6,19 @@
 
 `PYTHON` `SQL` `ARTIFICIAL INTELLIGENCE` `MACHINE LEARNING`
 
-\<table width="100%" bgcolor="#0d1117"> \<tr> \<td colspan="2" align="center"> \<h2>\<font color="#58a6ff">01 / ABOUT ME\</font>\</h2> \</td> \</tr> \<tr> \<td width="65%" valign="middle"> \<h3>Hello, I'm Vishal!\</h3>
+---
+
+\<h2>01 / ABOUT ME\</h2>
+
+\<table> \<tr> \<td width="68%" valign="middle">
+
+### Hello, I'm Vishal!
 
 I'm currently pursuing my **Master of Computer Applications (MCA)** at Kristu Jayanti (Deemed to be University).
 
-My interests lie in Data Analytics, Artificial Intelligence and Machine Learning. I enjoy exploring how data can be transformed into meaningful insights and how intelligent applications can solve real-world problems.
+My interests lie in Data Analytics, Artificial Intelligence and Machine Learning. I enjoy transforming raw data into meaningful insights and exploring how intelligent applications can solve real-world problems.
 
-I work with Python and SQL for data-related tasks and explore AI/ML technologies to build practical solutions.
+I work with Python and SQL for data-related tasks and explore AI/ML technologies to develop practical solutions.
 
 **Currently focused on:**
 
@@ -22,27 +28,23 @@ I work with Python and SQL for data-related tasks and explore AI/ML technologies
 - Data-driven problem solving
 - Building practical technology projects
 
-\</td>
-\<td width="35%" align="center" valign="middle">
-\<img src="assets/chess-match%20%281%29.gif" width="230" alt="Chess animation"/>
-\</td>
-\</tr>
-\</table>
+\</td> \<td width="32%" align="center" valign="middle">
+
+\<img src="./assets/chess-match%20%281%29.gif" width="230" alt="Chess animation"/>
+
+\</td> \</tr> \</table>
 
 ---
 
-\<table width="100%" bgcolor="#0d1117">
-\<tr>
-\<td>
-\<h2>\<font color="#58a6ff">02 / SELECTED PROJECTS\</font>\</h2>
+\<h2>02 / SELECTED PROJECTS\</h2>
 
 ### 01. RAG Workbench
 
 **An AI-powered retrieval and knowledge workflow project.**
 
-Exploring how documents and unstructured information can be processed, indexed and retrieved to provide relevant, context-aware responses.
+Exploring how documents and unstructured information can be processed, indexed and retrieved to generate relevant, context-aware responses.
 
-**Project focus:**
+**Project highlights:**
 
 - Document-based knowledge retrieval
 - Processing and organizing information
@@ -51,15 +53,13 @@ Exploring how documents and unstructured information can be processed, indexed a
 
 `PYTHON` `RAG` `AI` `LLM`
 
-[Explore Repository →](https://github.com/VishalJangirM/Rag-workbench)
-
----
+[View Project Repository →](https://github.com/VishalJangirM/Rag-workbench)
 
 ### 02. Data Analytics
 
 **Exploring data through analysis and visualization.**
 
-Developing practical analytical skills through working with datasets, writing SQL queries and exploring ways to communicate insights through meaningful visualizations.
+Developing analytical skills through working with datasets, writing SQL queries and communicating insights through meaningful visualizations.
 
 **Areas of exploration:**
 
@@ -72,22 +72,18 @@ Developing practical analytical skills through working with datasets, writing SQ
 
 *More analytics projects coming soon.*
 
-\</td>
-\</tr>
-\</table>
-
 ---
 
-\<table width="100%" bgcolor="#0d1117">
-\<tr>
-\<td colspan="2" align="center">
-\<h2>\<font color="#58a6ff">03 / MY WORKSPACE\</font>\</h2>
-\<h3>Behind the Screen\</h3>
-\</td>
-\</tr>
+\<h2>03 / MY WORKSPACE\</h2>
+
+### Behind the Screen
+
+\<table>
 \<tr>
 \<td width="38%" align="center" valign="middle">
-\<img src="assets/retro-computer-clear.gif" width="250" alt="Retro desktop computer animation"/>
+
+\<img src="./assets/retro-computer-clear.gif" width="250" alt="Retro desktop computer animation"/>
+
 \</td>
 \<td width="62%" valign="middle">
 
@@ -99,7 +95,7 @@ I believe consistent practice and hands-on experimentation are essential to beco
 
 **My approach:**
 
-- Learn concepts through practical implementation.
+- Learn through practical implementation.
 - Break complex problems into smaller tasks.
 - Write clean and understandable code.
 - Explore new tools and technologies.
@@ -111,10 +107,7 @@ I believe consistent practice and hands-on experimentation are essential to beco
 
 ---
 
-\<table width="100%" bgcolor="#0d1117">
-\<tr>
-\<td>
-\<h2>\<font color="#58a6ff">04 / TECHNICAL TOOLKIT\</font>\</h2>
+\<h2>04 / TECHNICAL TOOLKIT\</h2>
 
 ### Programming & Data
 
@@ -135,16 +128,9 @@ I believe consistent practice and hands-on experimentation are essential to beco
 - Information Retrieval
 - Database Management
 
-\</td>
-\</tr>
-\</table>
-
 ---
 
-\<table width="100%" bgcolor="#0d1117">
-\<tr>
-\<td>
-\<h2>\<font color="#58a6ff">05 / EXPERIENCE\</font>\</h2>
+\<h2>05 / EXPERIENCE\</h2>
 
 ### Artificial Intelligence Intern
 
@@ -160,35 +146,21 @@ Worked on the AI Study Buddy learning assistant project, gaining practical expos
 - Prepared structured data for AI-powered learning applications.
 - Gained hands-on experience with Python-based data processing workflows.
 
-\</td>
-\</tr>
-\</table>
-
 ---
 
-\<table width="100%" bgcolor="#0d1117">
-\<tr>
-\<td>
-\<h2>\<font color="#58a6ff">06 / GITHUB ACTIVITY\</font>\</h2>
+\<h2>06 / GITHUB ACTIVITY\</h2>
 
 ### Building. Learning. Improving.
 
 GitHub is where I maintain my projects, experiment with technologies and document my development journey.
 
-I believe in learning through implementation and continuously improving my problem-solving and programming skills.
+I believe in learning through implementation and continuously improving my programming and problem-solving skills.
 
 [Explore My GitHub Profile →](https://github.com/VishalJangirM)
 
-\</td>
-\</tr>
-\</table>
-
 ---
 
-\<table width="100%" bgcolor="#0d1117">
-\<tr>
-\<td align="center">
-\<h2>\<font color="#58a6ff">07 / LET'S CONNECT\</font>\</h2>
+\<h2>07 / LET'S CONNECT\</h2>
 
 ### Have an interesting opportunity or project?
 
@@ -200,10 +172,8 @@ Always open to learning, collaborating and connecting with people working on int
 
 [GitHub Profile](https://github.com/VishalJangirM)
 
+---
+
 **Vishal Jangir M.**
 
 `© 2026 · BUILT WITH CURIOSITY AND CODE`
-
-\</td>
-\</tr>
-\</table>
