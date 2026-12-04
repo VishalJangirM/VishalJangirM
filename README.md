@@ -1,6 +1,6 @@
 # VISHAL JANGIR M.
 
-### · Data · Data Analyst · AI Developer 
+### Data · Data Analyst · AI Developer 
 
 \<p align="center">   \<img src="assets/pixel-character.gif" width="90" alt="Animated pixel character"> \</p>
 
