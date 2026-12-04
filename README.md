@@ -72,7 +72,7 @@ Developing analytical skills through working with datasets, writing SQL queries 
 
 <h2>03 / MY WORKSPACE</h2>
 
-<img align="left" src="./assets/retro-computer-clear.gif" width="250" hspace="20" alt="Retro desktop computer animation">
+<img align="right" src="./assets/retro-computer-clear.gif" width="230" hspace="20" alt="Retro desktop computer animation">
 
 ### Behind the Screen
 
