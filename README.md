@@ -52,5 +52,8 @@ A future featured analytics project.
 ---
 
 ## 05 / Let's Connect
+<p align="center">
+  <img src="assets/coffee-commit.gif" width="420" alt="Coffee mug draining as commits are typed">
+</p>
 
 [GitHub](https://github.com/VishalJangirM)
