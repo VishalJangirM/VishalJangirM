@@ -10,13 +10,11 @@
 
 <h2>01 / ABOUT ME</h2>
 
-<table>
-<tr>
-<td width="68%" valign="middle">
+<img align="right" src="./assets/chess-match%20%281%29.gif" width="230" hspace="20" alt="Chess animation">
 
 ### Hello, I'm Vishal!
 
-I'm currently pursuing my **Master of Computer Applications (MCA)** at Kristu Jayanti (Deemed to be University).
+I'm currently pursuing my **Master of Computer Applications (MCA)**.
 
 My interests lie in Data Analytics, Artificial Intelligence and Machine Learning. I enjoy transforming raw data into meaningful insights and exploring how intelligent applications can solve real-world problems.
 
@@ -30,14 +28,7 @@ I work with Python and SQL for data-related tasks and explore AI/ML technologies
 - Data-driven problem solving
 - Building practical technology projects
 
-</td>
-<td width="32%" align="center" valign="middle">
-
-<img src="./assets/chess-match%20%281%29.gif" width="230" alt="Chess animation">
-
-</td>
-</tr>
-</table>
+<br clear="all">
 
 ---
 
@@ -81,16 +72,9 @@ Developing analytical skills through working with datasets, writing SQL queries 
 
 <h2>03 / MY WORKSPACE</h2>
 
+<img align="left" src="./assets/retro-computer-clear.gif" width="250" hspace="20" alt="Retro desktop computer animation">
+
 ### Behind the Screen
-
-<table>
-<tr>
-<td width="38%" align="center" valign="middle">
-
-<img src="./assets/retro-computer-clear.gif" width="250" alt="Retro desktop computer animation">
-
-</td>
-<td width="62%" valign="middle">
 
 I enjoy learning by building, experimenting and solving problems.
 
@@ -106,9 +90,7 @@ I believe consistent practice and hands-on experimentation are essential to beco
 - Explore new tools and technologies.
 - Improve projects through experimentation.
 
-</td>
-</tr>
-</table>
+<br clear="all">
 
 ---
 
@@ -116,12 +98,10 @@ I believe consistent practice and hands-on experimentation are essential to beco
 
 ### Programming & Data
 
-| Category | Technologies |
-|---|---|
-| Programming | Python, SQL, Java |
-| Data Analytics | Excel, Power BI |
-| AI / ML | Machine Learning, NLP, RAG |
-| Development Tools | Git, GitHub, VS Code |
+**Programming:** Python, SQL, Java<br>
+**Data Analytics:** Excel, Power BI<br>
+**AI / ML:** Machine Learning, NLP, RAG<br>
+**Development Tools:** Git, GitHub, VS Code
 
 ### Areas of Interest
 
@@ -167,6 +147,8 @@ I believe in learning through implementation and continuously improving my progr
 
 <h2>07 / LET'S CONNECT</h2>
 
+<img align="right" src="./assets/coffee-commit.gif" width="230" hspace="20" alt="Coffee and commit animation">
+
 ### Have an interesting opportunity or project?
 
 I'm interested in entry-level opportunities in:
@@ -175,7 +157,9 @@ I'm interested in entry-level opportunities in:
 
 Always open to learning, collaborating and connecting with people working on interesting technology.
 
-[GitHub Profile](https://github.com/VishalJangirM)
+[LinkedIn](https://www.linkedin.com/in/vishaljangirm/) · [GitHub Profile](https://github.com/VishalJangirM)
+
+<br clear="all">
 
 ---
 
