@@ -8,9 +8,11 @@
 
 ---
 
-\<h2>01 / ABOUT ME\</h2>
+<h2>01 / ABOUT ME</h2>
 
-\<table> \<tr> \<td width="68%" valign="middle">
+<table>
+<tr>
+<td width="68%" valign="middle">
 
 ### Hello, I'm Vishal!
 
@@ -28,15 +30,18 @@ I work with Python and SQL for data-related tasks and explore AI/ML technologies
 - Data-driven problem solving
 - Building practical technology projects
 
-\</td> \<td width="32%" align="center" valign="middle">
+</td>
+<td width="32%" align="center" valign="middle">
 
-\<img src="./assets/chess-match%20%281%29.gif" width="230" alt="Chess animation"/>
+<img src="./assets/chess-match%20%281%29.gif" width="230" alt="Chess animation">
 
-\</td> \</tr> \</table>
+</td>
+</tr>
+</table>
 
 ---
 
-\<h2>02 / SELECTED PROJECTS\</h2>
+<h2>02 / SELECTED PROJECTS</h2>
 
 ### 01. RAG Workbench
 
@@ -74,18 +79,18 @@ Developing analytical skills through working with datasets, writing SQL queries 
 
 ---
 
-\<h2>03 / MY WORKSPACE\</h2>
+<h2>03 / MY WORKSPACE</h2>
 
 ### Behind the Screen
 
-\<table>
-\<tr>
-\<td width="38%" align="center" valign="middle">
+<table>
+<tr>
+<td width="38%" align="center" valign="middle">
 
-\<img src="./assets/retro-computer-clear.gif" width="250" alt="Retro desktop computer animation"/>
+<img src="./assets/retro-computer-clear.gif" width="250" alt="Retro desktop computer animation">
 
-\</td>
-\<td width="62%" valign="middle">
+</td>
+<td width="62%" valign="middle">
 
 I enjoy learning by building, experimenting and solving problems.
 
@@ -101,22 +106,22 @@ I believe consistent practice and hands-on experimentation are essential to beco
 - Explore new tools and technologies.
 - Improve projects through experimentation.
 
-\</td>
-\</tr>
-\</table>
+</td>
+</tr>
+</table>
 
 ---
 
-\<h2>04 / TECHNICAL TOOLKIT\</h2>
+<h2>04 / TECHNICAL TOOLKIT</h2>
 
 ### Programming & Data
 
-| Category          | Technologies               |
-| ----------------- | -------------------------- |
-| Programming       | Python, SQL, Java          |
-| Data Analytics    | Excel, Power BI            |
-| AI / ML           | Machine Learning, NLP, RAG |
-| Development Tools | Git, GitHub, VS Code       |
+| Category | Technologies |
+|---|---|
+| Programming | Python, SQL, Java |
+| Data Analytics | Excel, Power BI |
+| AI / ML | Machine Learning, NLP, RAG |
+| Development Tools | Git, GitHub, VS Code |
 
 ### Areas of Interest
 
@@ -130,7 +135,7 @@ I believe consistent practice and hands-on experimentation are essential to beco
 
 ---
 
-\<h2>05 / EXPERIENCE\</h2>
+<h2>05 / EXPERIENCE</h2>
 
 ### Artificial Intelligence Intern
 
@@ -148,7 +153,7 @@ Worked on the AI Study Buddy learning assistant project, gaining practical expos
 
 ---
 
-\<h2>06 / GITHUB ACTIVITY\</h2>
+<h2>06 / GITHUB ACTIVITY</h2>
 
 ### Building. Learning. Improving.
 
@@ -160,7 +165,7 @@ I believe in learning through implementation and continuously improving my progr
 
 ---
 
-\<h2>07 / LET'S CONNECT\</h2>
+<h2>07 / LET'S CONNECT</h2>
 
 ### Have an interesting opportunity or project?
 
