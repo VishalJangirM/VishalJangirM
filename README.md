@@ -20,4 +20,4 @@
 
 <p align="center"><a href="https://www.linkedin.com/in/vishaljangirm/">LinkedIn</a> · <a href="https://github.com/VishalJangirM">GitHub Profile</a></p>
 
-<p align="center">© 2026 · BUILT WITH CURIOSITY AND CODE</p>
+<p align="center">Vishal Jangir M © 2026 · BUILT WITH CURIOSITY AND CODE</p>
